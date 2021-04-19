@@ -15,5 +15,7 @@
   * 용어 2-1
 # 문서링크
 [Test](http://github.com/B-G-Y/study-2)
+
 [미생성 문서1](http://github.com/B-G-Y/study-2/wiki/미생성)
+
 [[미생성 문서2]]
